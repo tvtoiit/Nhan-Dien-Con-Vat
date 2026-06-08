@@ -13,6 +13,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 # Chuẩn hóa dữ liệu
+# 20% dữ liệu → Validation
+# 80% dữ liệu → Training
+# Train images: 5122
+# Validation images: 1280
 train_datagen = ImageDataGenerator(
     rescale=1./255,
     validation_split=0.2
